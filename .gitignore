@@ -1,0 +1,11 @@
+.idea
+*.iml
+venv
+.venv
+target
+*.log
+data
+__pycache__
+*.pyc
+*.hdev
+*.hdl
