@@ -102,8 +102,9 @@ class Realsense:
                 # Apply colormap on depth image (image must be converted to 8-bit per pixel first)
                 depth_colormap = cv2.applyColorMap(cv2.convertScaleAbs(depth_image, alpha=0.03), cv2.COLORMAP_JET)
                 # Show images
-                cv2.imshow('color', color_image)
-                cv2.imshow('depth', depth_colormap)
+                resized_color_image = cv2.resize(color_image, None, fx=0.45, fy=0.45, interpolation=cv2.INTER_AREA)
+                cv2.imshow('color', resized_color_image)
+                # cv2.imshow('depth', depth_colormap)
                 if self.camera_signal == True:
                     self.camera_signal = False
                     count = 0
