@@ -34,6 +34,7 @@ class DHPgi(Hand):
     def set_power(self, power):
         pass
 
+
     def init(self):
         pass
 
